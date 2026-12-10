@@ -1,5 +1,56 @@
 # 🖥️ AltServer
 
+## <mark style="color:blue;">AltServer 1.8.5 (macOS only)</mark>
+
+<mark style="color:blue;">**October 21, 2026**</mark>
+
+* Fixes HTTP 503 errors when installing AltStore
+
+## <mark style="color:blue;">AltServer 1.8.4</mark>
+
+<mark style="color:blue;">**October 21, 2026**</mark>
+
+* Fixes 415 errors when sideloading and refreshing apps.
+
+## <mark style="color:blue;">AltServer 1.8.3</mark>
+
+<mark style="color:blue;">**October 28, 2026**</mark>
+
+* Fixes 503 and -80046 errors when sideloading and refreshing apps.
+
+## <mark style="color:blue;">AltServer 1.8.2 (macOS only)</mark>
+
+<mark style="color:blue;">**October 21, 2026**</mark>
+
+* Fixes -80045 errors when sideloading and refreshing apps.
+
+## <mark style="color:blue;">AltServer 1.8.1 (macOS only)</mark>
+
+<mark style="color:blue;">**September 17, 2026**</mark>
+
+* Fixes “could not retrieve anisette data value 'machineID'” errors on macOS 27
+
+## <mark style="color:blue;">AltServer 1.8</mark>
+
+<mark style="color:blue;">**September 14, 2026**</mark>
+
+### **New**
+
+* Supports Remote AltServer setup
+* Supports ARM on Windows
+
+## <mark style="color:blue;">AltServer 1.7.6 (macOS only)</mark>
+
+<mark style="color:blue;">**September 10, 2026**</mark>
+
+* Fixes HTTP 503 error when signing in with Apple ID
+
+## <mark style="color:blue;">AltServer 1.7.5 (macOS only)</mark>
+
+<mark style="color:blue;">**September 8, 2026**</mark>
+
+* Fixes issues with Apple ID sign-in
+
 ## <mark style="color:blue;">AltServer 1.7.4 (Windows only)</mark>
 
 <mark style="color:blue;">**March 24, 2026**</mark>

@@ -1,5 +1,17 @@
 # 🛍️ AltStore Classic
 
+## <mark style="color:green;">AltStore 2.3.3</mark>
+
+<mark style="color:green;">**October 28, 2026**</mark>
+
+* Fixes 415 errors when sideloading and refreshing apps.
+
+## <mark style="color:green;">AltStore 2.3.2</mark>
+
+<mark style="color:green;">**October 28, 2026**</mark>
+
+* Fixes 503 and -80046 errors when sideloading and refreshing apps.
+
 ## <mark style="color:green;">AltStore 2.3.1</mark>
 
 <mark style="color:green;">**October 21, 2026**</mark>
@@ -304,7 +316,7 @@ Liquid Glass UI
 * Fixed race condition causing duplicate background refresh notifications (or none)
 * Fixed Error Log not displaying all detailed info for certain errors
 
-##
+
 
 ## <mark style="color:green;">AltStore 1.6.3</mark>
 
