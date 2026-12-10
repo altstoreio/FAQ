@@ -1,8 +1,30 @@
 # 🖥️ AltServer
 
+## <mark style="color:blue;">AltServer 1.8.6</mark>
+
+<mark style="color:blue;">**December 10, 2026**</mark>
+
+**AltServer Mac**
+
+• Fixed repeated 2FA prompts on macOS 27.
+
+• Fixed 2FA failing on macOS 27 for Apple IDs with Advanced Data Protection enabled.
+
+• Fixed additional HTTP 503 errors when installing AltStore on macOS 26 and earlier.
+
+• Fixed "A Mac with macOS version 10.13 or later is required" error when signing in on macOS 27.<br>
+
+**AltServer Windows**
+
+• Fixed repeated 2FA prompts when installing AltStore.
+
+• Fixed "A Mac with macOS version 10.13 or later is required" error when signing in.
+
+• Fixed 2FA codes not arriving by text message.
+
 ## <mark style="color:blue;">AltServer 1.8.5 (macOS only)</mark>
 
-<mark style="color:blue;">**October 21, 2026**</mark>
+<mark style="color:blue;">**November 10, 2026**</mark>
 
 * Fixes HTTP 503 errors when installing AltStore
 

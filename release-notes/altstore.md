@@ -2,7 +2,17 @@
 
 ## <mark style="color:green;">AltStore 2.3.3</mark>
 
-<mark style="color:green;">**October 28, 2026**</mark>
+<mark style="color:green;">**December 10, 2026**</mark>
+
+* Fixed "The remote AltServer couldn’t complete this operation" error when installed via AltStore PAL (thanks @pamplemouche!)
+* Fixed repeated 2FA prompts when using Remote AltServer (thanks @sshane & @ehfreema!)
+* Fixed 2FA failing for Apple IDs with Advanced Data Protection enabled (thanks @Daan-25!)
+* Fixed additional 503 errors when sideloading and refreshing apps with AltServer
+* Fixed "A Mac with macOS version 10.13 or later is required" error when signing in
+
+## <mark style="color:green;">AltStore 2.3.3</mark>
+
+<mark style="color:green;">**November 10, 2026**</mark>
 
 * Fixes 415 errors when sideloading and refreshing apps.
 
