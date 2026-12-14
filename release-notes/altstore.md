@@ -1,6 +1,6 @@
 # 🛍️ AltStore Classic
 
-## <mark style="color:green;">AltStore 2.3.3</mark>
+## <mark style="color:green;">AltStore 2.3.4</mark>
 
 <mark style="color:green;">**December 10, 2026**</mark>
 
